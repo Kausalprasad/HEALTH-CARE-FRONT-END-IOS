@@ -2325,6 +2325,7 @@ import { AuthContext } from "../../context/AuthContext";
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { BASE_URL } from '../../config/config';
 import Sidebar from "../../components/Sidebar";
+import BottomNavigation from "../../components/BottomNavigation";
 
 const { width: screenWidth, height: screenHeight } = Dimensions.get('window');
 
@@ -2907,37 +2908,7 @@ export default function HealthDashboard({ navigation }) {
       </ScrollView>
 
       {/* Bottom Navigation */}
-      <View style={styles.bottomNav}>
-        <TouchableOpacity style={styles.navItem}>
-          <Image
-            source={require("../../../assets/Dashoabdicons/home.png")}
-            style={styles.navIcon}
-          />
-          <Text style={[styles.navText, { color: "#7475B4" }]}>Home</Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity
-          style={styles.navItem}
-          onPress={() => navigation.navigate("CaregiverDashboard")}
-        >
-          <Image
-            source={require("../../../assets/Dashoabdicons/dashboad.png")}
-            style={styles.navIcon}
-          />
-          <Text style={styles.navText}>Dashboard</Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity
-          style={styles.navItem}
-          onPress={() => navigation.navigate("LoginVaultId")}
-        >
-          <Image
-            source={require("../../../assets/Dashoabdicons/Vector.png")}
-            style={styles.navIcon}
-          />
-          <Text style={styles.navText}>Vault</Text>
-        </TouchableOpacity>
-      </View>
+      <BottomNavigation navigation={navigation} activeScreen="Home" />
 
       {/* Siri Orb Button */}
       <View style={styles.chatbotButton}>

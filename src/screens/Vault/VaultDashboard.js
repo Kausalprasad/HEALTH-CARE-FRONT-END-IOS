@@ -18,6 +18,7 @@ import { Ionicons } from "@expo/vector-icons"
 import { getAuth } from "firebase/auth"
 import * as WebBrowser from "expo-web-browser"
 import { BASE_URL } from "../../config/config"
+import BottomNavigation from "../../components/BottomNavigation"
 
 export default function VaultScreen({ navigation }) {
   const [files, setFiles] = useState([])
@@ -412,6 +413,7 @@ export default function VaultScreen({ navigation }) {
           </View>
         </View>
       )}
+      <BottomNavigation navigation={navigation} activeScreen="Vault" />
     </SafeAreaView>
   )
 }

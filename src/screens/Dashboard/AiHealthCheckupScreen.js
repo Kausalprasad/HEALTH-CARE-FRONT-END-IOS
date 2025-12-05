@@ -88,7 +88,7 @@ const HealthCheckupApp = ({ navigation }) => {
   subtitle: 'AI-powered PCOSS detection',
   icon: require('../../../assets/AiHealthCheckUp/Cycle.png'),
   bgColor: '#FBE9E7',
-  onPress: () => navigation.navigate('PCOSS'),
+  onPress: () => navigation.navigate('PCOSScreening'),
 }
 
 
